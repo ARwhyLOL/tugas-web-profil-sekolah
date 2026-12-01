@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jurusan - SMK Brantas Karangkates</title>
+    <meta
+      name="description"
+      content="Daftar jurusan dan deskripsi program keahlian SMK Brantas Karangkates."
+    />
+    <link rel="icon" href="assets/img/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-fb" viewBox="0 0 24 24">
+        <path
+          d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"
+        />
+      </symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24">
+        <path
+          fill-rule="evenodd"
+          d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.1a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"
+        />
+      </symbol>
+      <symbol id="i-yt" viewBox="0 0 24 24">
+        <path
+          fill-rule="evenodd"
+          d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15V9l5.2 3z"
+        />
+      </symbol>
+      <symbol id="i-tt" viewBox="0 0 24 24">
+        <path
+          d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.27 0 .53.04.77.12V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.17-1.6z"
+        />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="M15.5 15.5L21 21" />
+      </symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></symbol>
+      <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></symbol>
+    </svg>
+    <a class="skip" href="#isi">Lewati ke isi halaman</a>
+    
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="index.html" aria-label="SMK Brantas Karangkates, ke beranda">
+          <img
+            src="assets/img/logo.png"
+            alt="Logo SMK Brantas Karangkates"
+            width="86"
+            height="86"
+          />
+          <span>SMK Brantas<br />Karangkates</span>
+        </a>
+        <a class="ppdb" href="kontak.html" aria-label="Penerimaan peserta didik baru, klik di sini">
+          <b>PENERIMAAN<em>PESERTA DIDIK BARU</em></b>
+          <small>KLIK DISINI</small>
+        </a>
+      </div>
+    </header>
+    <nav class="mainnav" aria-label="Menu utama">
+      <div class="container">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span></span>Menu
+        </button>
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="jurusan.html" class="active" aria-current="page">Jurusan</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <form class="searchbox" action="cari.html" method="get" role="search">
+          <input type="search" name="q" placeholder="Search..." aria-label="Cari di situs" />
+          <button type="submit" aria-label="Cari">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search" /></svg>
+          </button>
+        </form>
+      </div>
+    </nav>
+
+    <main id="isi">
+      <div class="page-head">
+        <div class="container">
+          <nav class="crumbs" aria-label="Remah roti">
+            <a href="index.html">Beranda</a> &rsaquo; Jurusan
+          </nav>
+          <h1>Jurusan</h1>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <section id="daftar-jurusan">
+            <p class="lead">
+              Setiap jurusan memiliki bengkel praktik dan unit teaching factory. Daftar ini disusun
+              dari pemberitaan publik; tambahkan jurusan lain bila ada.
+            </p>
+            <div class="table-wrap">
+              <table class="data">
+                <caption>
+                  Daftar jurusan SMK Brantas Karangkates
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col" rowspan="2">Bidang</th>
+                    <th scope="col" rowspan="2">Program keahlian</th>
+                    <th scope="colgroup" colspan="2">Kerja sama dan prospek</th>
+                  </tr>
+                  <tr>
+                    <th scope="col">Mitra industri</th>
+                    <th scope="col">Prospek kerja</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Otomotif</th>
+                    <td>Teknik Kendaraan Ringan</td>
+                    <td>Suzuki, PT Astra Otoparts, Yamaha</td>
+                    <td>Mekanik bengkel dan perusahaan komponen otomotif</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"> Mesin</th>
+                    <td>Yamaha</td>
+                    <td>Mekanik, Pembubutan Mesin</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Ketenagalistrikan</th>
+                    <td>Teknik Ketenaga Listrik</td>
+                    <td>PLN</td>
+                    <td>Teknisi listrik, Jaringan</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Desain</th>
+                    <td>Desain Komunikasi dan Visual</td>
+                    <td>Sony Entertaiment</td>
+                    <td>Animasi, Desain, Fotografi</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Komputer</th>
+                    <td>Rekayasa Perangkat Lunak</td>
+                    <td>P.T Universal Big Data</td>
+                    <td>Game Developer, Software Enginering,</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Pakaian</th>
+                    <td>Tata Buasana</td>
+                    <td>Adidas</td>
+                    <td>Penjahit Pakaian, Desainer Pakaian</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Memasak</th>
+                    <td>Tata Boga</td>
+                    <td>ITN</td>
+                    <td>Juru Masak</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="jurusan-item" id="tkr-ringkas">
+            <figure class="figure">
+              <img
+                src="assets/img/TKL"
+                alt="Ilustrasi mobil untuk jurusan Teknik Kendaraan Ringan"
+                width="640"
+                height="360"
+              />
+            </figure>
+            <div>
+              <h2>Teknik Kendaraan Ringan (TKR)</h2>
+              <dl class="dl">
+                <div>
+                  <dt>Deskripsi</dt>
+                  <dd>
+                    Siswa merawat dan memperbaiki mobil, termasuk ganti oli dan spooring balancing.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Praktik</dt>
+                  <dd>
+                    Bengkel praktik bekerja sama dengan Suzuki dan melayani kendaraan Guru dan masyarakat.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Prospek kerja</dt>
+                  <dd>
+                    PT Astra Otoparts.
+                  </dd>
+                </div>
+              </dlv>
+            </div>
+          </section>
+
+          <section class="jurusan-item" id="tbsm-ringkas">
+            <figure class="figure">
+              <img
+                src="assets/img/tbsm.svg"
+                alt="Ilustrasi sepeda motor untuk jurusan Teknik Mesin"
+                width="640"
+                height="360"
+              />
+            </figure>
+            <div>
+              <h2>Teknik Mesin</h2>
+              <dl class="dl">
+                <div>
+                  <dt>Deskripsi</dt>
+                  <dd>Siswa belajar memperbaiki mesin sekaligus memodifikasi mesin.</dd>
+                </div>
+                <div>
+                  <dt>Praktik</dt>
+                  <dd>
+                    Kampus 2 sekolah dan Yamaha bekerja sama dalam
+                    layanan perbaikan serta ganti oli.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Prospek kerja</dt>
+                  <dd>Yamaha.</dd>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="jurusan-item" id="listrik-ringkas">
+            <figure class="figure">
+              <img
+                src="assets/img/TKL"
+                alt="Praktik jurusan Teknik Listrik"
+                width="640"
+                height="360"
+              />
+            </figure>
+            <div>
+              <h2>Teknik Listrik</h2>
+              <dl class="dl">
+                <div>
+                  <dt>Deskripsi</dt>
+                  <dd>
+                    Jurusan yang berhubungan pada instalasi barang elektronik, AC dan jaringan.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Praktik</dt>
+                  <dd>
+                    Lab khusus untuk praktik jurusan Kelistrikan dan Lab Khusus untuk jurusan Kelistrikan bagian AC.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Prospek kerja</dt>
+                  <dd>PLN.</dd>
+                </div>
+              </dl>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container foot-grid">
+        <div>
+          <h3>SMK Brantas Karangkates</h3>
+          <address>
+            Jl. Lolaras No. 14, Karangkates<br />Sumberpucung, Kabupaten Malang<br />Jawa Timur
+          </address>
+        </div>
+        <div>
+          <h3>Menu</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="jurusan.html">Jurusan</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Ikuti kami</h3>
+          <div class="social">
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fb" /></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig" /></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-yt" /></svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tt" /></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container copy">
+        &copy; <time datetime="2026">2026</time> SMK Brantas Karangkates. Tugas Web profil sekolah.
+      </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
